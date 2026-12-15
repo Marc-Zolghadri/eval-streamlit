@@ -49,3 +49,11 @@ Chaque modification poussée sur `main` est publiée automatiquement.
 - `lib/plots.py`, `lib/export.py`, `lib/explications.py` — graphiques, téléchargement des résultats, onglets d'explication
 
 Usage pédagogique : les modèles sont des approximations en régime stable ; vérifier leurs hypothèses avant de conclure.
+
+## Licence
+
+© 2026 Marc Zolghadri · ISAE-Supméca. Voir le fichier [LICENSE](LICENSE).
+
+- **Code source** (Python, mise en page, organisation du site) : tous droits réservés. Aucune réutilisation sans autorisation écrite.
+- **Contenus pédagogiques** créés par l'auteur (textes explicatifs, exemples, grille GRAI du cours, données d'exemple du lean lab) : [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr).
+- **Éléments de tiers** (logo ISAE-Supméca, méthodes et résultats publiés cités, bibliothèques logicielles) : soumis aux droits de leurs titulaires.

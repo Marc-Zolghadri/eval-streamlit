@@ -71,3 +71,12 @@ try:
 finally:
     # aussi quand la page s'arrête par st.stop() : on propose ce qui a déjà été calculé
     export.render(export_slot)
+    # mention de droits, en bas de la barre latérale (markdown : non collecté par l'export)
+    st.sidebar.markdown(
+        "<div style='font-size:.75rem;color:#6B6E7A;margin-top:1.5rem;line-height:1.35'>"
+        "© 2026 Marc Zolghadri · ISAE-Supméca<br>"
+        "Code : tous droits réservés.<br>"
+        "Contenus pédagogiques : "
+        "<a href='https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr' target='_blank'>CC BY-NC-ND 4.0</a>, "
+        "sauf éléments de tiers.</div>",
+        unsafe_allow_html=True)

@@ -1,0 +1,54 @@
+Factory Physics · EVAL — ISAE-Supméca
+Copyright © 2026 Marc Zolghadri. Tous droits réservés.
+
+Ce dépôt et le site qui en est issu (application Streamlit du module EVAL)
+sont protégés par le Code de la propriété intellectuelle. Leurs éléments relèvent
+de deux régimes distincts.
+
+
+1. CODE SOURCE — TOUS DROITS RÉSERVÉS
+
+Sont concernés : les fichiers Python (app.py, lib/, pages/), la configuration,
+la mise en page, les feuilles de style et l'organisation du site.
+
+Aucune licence n'est accordée sur le code. Sauf autorisation écrite préalable
+de l'auteur, il est interdit de le copier, le reproduire, le modifier,
+l'adapter, le traduire, le distribuer, le publier, l'héberger ou l'exploiter,
+en tout ou en partie, à quelque fin que ce soit.
+
+La consultation du site par les élèves autorisés, dans le cadre des
+enseignements de l'auteur, ne confère aucun droit sur le code.
+
+
+2. CONTENUS PÉDAGOGIQUES — CC BY-NC-ND 4.0
+
+Sont concernés : les textes explicatifs (dossier explications/ et textes
+affichés dans les pages), les exemples, les énoncés et les données d'exemple
+créés par l'auteur (notamment la grille GRAI vierge du cours, l'exemple de
+grille du lean lab et les données d'exemple des lignes du lean lab).
+
+Ces contenus sont mis à disposition selon les termes de la licence Creative
+Commons Attribution — Pas d'utilisation commerciale — Pas de modification
+4.0 International (CC BY-NC-ND 4.0) :
+https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr
+
+Vous pouvez les partager tels quels, à condition :
+  - de citer l'auteur (Marc Zolghadri, ISAE-Supméca) et la source ;
+  - de ne pas en faire un usage commercial ;
+  - de ne pas diffuser de version modifiée.
+
+
+3. ÉLÉMENTS DE TIERS
+
+Les éléments empruntés à d'autres œuvres restent soumis aux droits de leurs
+titulaires et ne sont couverts ni par la section 1 ni par la section 2 :
+  - le logo et les marques d'ISAE-Supméca ;
+  - les méthodes et résultats publiés que le site met en œuvre et dont il cite
+    les auteurs (méthode GRAI, loi de Little, équations de Factory Physics de
+    W. J. Hopp et M. L. Spearman, approximations de Kingman et de Sakasegawa,
+    théorème de Jackson) ;
+  - les bibliothèques logicielles utilisées (Streamlit, NumPy, SciPy, pandas,
+    Plotly…), chacune sous sa propre licence.
+
+
+Pour toute demande d'autorisation : Marc Zolghadri, ISAE-Supméca.
